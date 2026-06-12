@@ -1,0 +1,9 @@
+[
+  { "id": "electronics", "name": "Elektronik", "icon": "📱", "color": "#3b82f6" },
+  { "id": "fashion", "name": "Moda", "icon": "👗", "color": "#ec4899" },
+  { "id": "home", "name": "Ev & Yaşam", "icon": "🏠", "color": "#22c55e" },
+  { "id": "sports", "name": "Spor", "icon": "⚽", "color": "#f59e0b" },
+  { "id": "beauty", "name": "Güzellik", "icon": "💄", "color": "#a855f7" },
+  { "id": "toys", "name": "Oyuncak", "icon": "🧸", "color": "#ef4444" },
+  { "id": "accessories", "name": "Aksesuar", "icon": "⌚", "color": "#06b6d4" }
+]

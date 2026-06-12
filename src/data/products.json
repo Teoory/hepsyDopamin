@@ -1,0 +1,478 @@
+[
+  {
+    "id": "p1",
+    "name": "Kablosuz Bluetooth Kulaklık Pro X",
+    "description": "Aktif gürültü engelleme, 40 saat pil ömrü ve premium ses kalitesi sunan kablosuz kulaklık.",
+    "price": 899,
+    "originalPrice": 1499,
+    "category": "electronics",
+    "rarity": "rare",
+    "popularity": 95,
+    "stock": 42,
+    "salesCount": 12847,
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&h=600&fit=crop"
+    ],
+    "tags": ["bluetooth", "kulaklık", "ses"],
+    "reviews": [
+      { "id": "r1", "author": "Ahmet K.", "rating": 5, "comment": "Ses kalitesi mükemmel, pil ömrü harika!", "date": "2025-11-15", "helpful": 234 },
+      { "id": "r2", "author": "Zeynep M.", "rating": 4, "comment": "Güzel ürün ama kılıf biraz büyük.", "date": "2025-10-22", "helpful": 89 }
+    ]
+  },
+  {
+    "id": "p2",
+    "name": "Akıllı Saat Ultra Fit",
+    "description": "Kalp atışı takibi, GPS ve 100+ spor modu ile tam donanımlı akıllı saat.",
+    "price": 1299,
+    "originalPrice": 2199,
+    "category": "electronics",
+    "rarity": "epic",
+    "popularity": 88,
+    "stock": 28,
+    "salesCount": 9234,
+    "rating": 4.5,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1544117519-31a4b719223d?w=600&h=600&fit=crop"
+    ],
+    "tags": ["saat", "fitness", "akıllı"],
+    "reviews": [
+      { "id": "r3", "author": "Can D.", "rating": 5, "comment": "Spor yaparken vazgeçilmez!", "date": "2025-12-01", "helpful": 156 }
+    ]
+  },
+  {
+    "id": "p3",
+    "name": "Retro Polaroid Kamera",
+    "description": "Anında baskı özellikli nostaljik polaroid kamera, 10 film hediye.",
+    "price": 649,
+    "category": "electronics",
+    "rarity": "uncommon",
+    "popularity": 72,
+    "stock": 65,
+    "salesCount": 4521,
+    "rating": 4.3,
+    "images": [
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&h=600&fit=crop"
+    ],
+    "tags": ["kamera", "retro", "fotoğraf"],
+    "reviews": [
+      { "id": "r4", "author": "Elif S.", "rating": 4, "comment": "Çok eğlenceli, hediye için ideal.", "date": "2025-09-18", "helpful": 67 }
+    ]
+  },
+  {
+    "id": "p4",
+    "name": "Oversize Hoodie - Midnight Black",
+    "description": "%100 pamuk, oversize kesim, premium kalite siyah hoodie.",
+    "price": 349,
+    "originalPrice": 599,
+    "category": "fashion",
+    "rarity": "common",
+    "popularity": 91,
+    "stock": 120,
+    "salesCount": 23456,
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=600&h=600&fit=crop"
+    ],
+    "tags": ["hoodie", "giyim", "kış"],
+    "reviews": [
+      { "id": "r5", "author": "Burak T.", "rating": 5, "comment": "Kumaş kalitesi çok iyi, tam oversize.", "date": "2025-11-28", "helpful": 312 }
+    ]
+  },
+  {
+    "id": "p5",
+    "name": "Sneaker Air Max Style",
+    "description": "Hafif ve rahat günlük spor ayakkabı, 6 renk seçeneği.",
+    "price": 799,
+    "originalPrice": 1299,
+    "category": "fashion",
+    "rarity": "rare",
+    "popularity": 94,
+    "stock": 55,
+    "salesCount": 18765,
+    "rating": 4.8,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0a29cb1cbe4f?w=600&h=600&fit=crop"
+    ],
+    "tags": ["ayakkabı", "sneaker", "spor"],
+    "reviews": [
+      { "id": "r6", "author": "Deniz A.", "rating": 5, "comment": "Çok rahat, her gün giyiyorum.", "date": "2025-12-05", "helpful": 445 }
+    ]
+  },
+  {
+    "id": "p6",
+    "name": "Deri Cüzdan - Vintage Brown",
+    "description": "El yapımı gerçek deri cüzdan, RFID koruma özellikli.",
+    "price": 249,
+    "category": "accessories",
+    "rarity": "common",
+    "popularity": 68,
+    "stock": 88,
+    "salesCount": 6789,
+    "rating": 4.4,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600&h=600&fit=crop"
+    ],
+    "tags": ["cüzdan", "deri", "aksesuar"],
+    "reviews": [
+      { "id": "r7", "author": "Murat Y.", "rating": 4, "comment": "Kaliteli deri, güzel işçilik.", "date": "2025-08-30", "helpful": 45 }
+    ]
+  },
+  {
+    "id": "p7",
+    "name": "LED Masa Lambası RGB",
+    "description": "Dokunmatik kontrol, 16 milyon renk, USB şarj portu.",
+    "price": 459,
+    "originalPrice": 799,
+    "category": "home",
+    "rarity": "uncommon",
+    "popularity": 76,
+    "stock": 73,
+    "salesCount": 5432,
+    "rating": 4.5,
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&h=600&fit=crop"
+    ],
+    "tags": ["lamba", "dekor", "led"],
+    "reviews": [
+      { "id": "r8", "author": "Selin B.", "rating": 5, "comment": "Odam çok güzel görünüyor artık!", "date": "2025-10-10", "helpful": 178 }
+    ]
+  },
+  {
+    "id": "p8",
+    "name": "Minimalist Duvar Saati",
+    "description": "Sessiz quartz mekanizma, modern ahşap çerçeve.",
+    "price": 189,
+    "category": "home",
+    "rarity": "common",
+    "popularity": 62,
+    "stock": 95,
+    "salesCount": 3210,
+    "rating": 4.2,
+    "images": [
+      "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=600&h=600&fit=crop"
+    ],
+    "tags": ["saat", "dekor", "duvar"],
+    "reviews": [
+      { "id": "r9", "author": "Ayşe L.", "rating": 4, "comment": "Şık ve sessiz, tavsiye ederim.", "date": "2025-07-14", "helpful": 34 }
+    ]
+  },
+  {
+    "id": "p9",
+    "name": "Yoga Matı Premium 6mm",
+    "description": "Kaymaz yüzey, taşıma askısı dahil, ekolojik malzeme.",
+    "price": 299,
+    "category": "sports",
+    "rarity": "common",
+    "popularity": 70,
+    "stock": 110,
+    "salesCount": 8765,
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&h=600&fit=crop"
+    ],
+    "tags": ["yoga", "fitness", "mat"],
+    "reviews": [
+      { "id": "r10", "author": "Gizem H.", "rating": 5, "comment": "Kalın ve rahat, çok memnunum.", "date": "2025-11-02", "helpful": 92 }
+    ]
+  },
+  {
+    "id": "p10",
+    "name": "Dumbbell Set 2x10kg",
+    "description": "Kauçuk kaplı profesyonel dambıl seti, ev sporları için ideal.",
+    "price": 549,
+    "originalPrice": 899,
+    "category": "sports",
+    "rarity": "uncommon",
+    "popularity": 65,
+    "stock": 34,
+    "salesCount": 2345,
+    "rating": 4.4,
+    "images": [
+      "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&h=600&fit=crop"
+    ],
+    "tags": ["dambıl", "fitness", "spor"],
+    "reviews": [
+      { "id": "r11", "author": "Emre P.", "rating": 4, "comment": "Evde antrenman için mükemmel.", "date": "2025-09-25", "helpful": 56 }
+    ]
+  },
+  {
+    "id": "p11",
+    "name": "Cilt Bakım Seti Deluxe",
+    "description": "Serum, nemlendirici ve göz kremi içeren 3'lü bakım seti.",
+    "price": 399,
+    "originalPrice": 699,
+    "category": "beauty",
+    "rarity": "rare",
+    "popularity": 82,
+    "stock": 67,
+    "salesCount": 11234,
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-0d53b4c4d4b0?w=600&h=600&fit=crop"
+    ],
+    "tags": ["cilt", "bakım", "kozmetik"],
+    "reviews": [
+      { "id": "r12", "author": "Fatma R.", "rating": 5, "comment": "Cildim çok yumuşak oldu!", "date": "2025-12-08", "helpful": 267 }
+    ]
+  },
+  {
+    "id": "p12",
+    "name": "Parfüm Essence Noir",
+    "description": "Odunsu ve baharatlı notalar, 100ml, uzun süre kalıcı.",
+    "price": 599,
+    "category": "beauty",
+    "rarity": "epic",
+    "popularity": 79,
+    "stock": 45,
+    "salesCount": 7654,
+    "rating": 4.5,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?w=600&h=600&fit=crop"
+    ],
+    "tags": ["parfüm", "koku", "lüks"],
+    "reviews": [
+      { "id": "r13", "author": "Kaan Ö.", "rating": 5, "comment": "Kokusu harika, çok kalıcı.", "date": "2025-10-30", "helpful": 189 }
+    ]
+  },
+  {
+    "id": "p13",
+    "name": "LEGO Uzay İstasyonu 1200 Parça",
+    "description": "Detaylı uzay istasyonu seti, 14+ yaş, koleksiyonluk.",
+    "price": 1899,
+    "originalPrice": 2999,
+    "category": "toys",
+    "rarity": "legendary",
+    "popularity": 86,
+    "stock": 15,
+    "salesCount": 3456,
+    "rating": 4.9,
+    "images": [
+      "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600&h=600&fit=crop"
+    ],
+    "tags": ["lego", "uzay", "koleksiyon"],
+    "reviews": [
+      { "id": "r14", "author": "Oğuz C.", "rating": 5, "comment": "Muhteşem detaylar, saatlerce eğlence!", "date": "2025-11-20", "helpful": 523 }
+    ]
+  },
+  {
+    "id": "p14",
+    "name": "Plush Dino Oyuncak XL",
+    "description": "Yumuşak peluş dinozor, 80cm, çocuklar için güvenli malzeme.",
+    "price": 279,
+    "category": "toys",
+    "rarity": "common",
+    "popularity": 74,
+    "stock": 89,
+    "salesCount": 5678,
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=600&h=600&fit=crop"
+    ],
+    "tags": ["oyuncak", "peluş", "çocuk"],
+    "reviews": [
+      { "id": "r15", "author": "Merve K.", "rating": 5, "comment": "Kızım bayıldı, çok yumuşak!", "date": "2025-12-03", "helpful": 134 }
+    ]
+  },
+  {
+    "id": "p15",
+    "name": "Gaming Mouse RGB Pro",
+    "description": "16000 DPI, programlanabilir tuşlar, ergonomik tasarım.",
+    "price": 499,
+    "originalPrice": 899,
+    "category": "electronics",
+    "rarity": "rare",
+    "popularity": 90,
+    "stock": 58,
+    "salesCount": 15678,
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600&h=600&fit=crop"
+    ],
+    "tags": ["gaming", "mouse", "rgb"],
+    "reviews": [
+      { "id": "r16", "author": "Berk S.", "rating": 5, "comment": "Oyun performansım arttı!", "date": "2025-11-11", "helpful": 298 }
+    ]
+  },
+  {
+    "id": "p16",
+    "name": "Mekanik Klavye Cherry MX",
+    "description": "RGB aydınlatma, alüminyum gövde, Türkçe Q klavye düzeni.",
+    "price": 1199,
+    "originalPrice": 1799,
+    "category": "electronics",
+    "rarity": "epic",
+    "popularity": 85,
+    "stock": 32,
+    "salesCount": 8901,
+    "rating": 4.8,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=600&fit=crop"
+    ],
+    "tags": ["klavye", "gaming", "mekanik"],
+    "reviews": [
+      { "id": "r17", "author": "Tolga V.", "rating": 5, "comment": "Yazma hissi muhteşem!", "date": "2025-10-05", "helpful": 412 }
+    ]
+  },
+  {
+    "id": "p17",
+    "name": "Güneş Gözlüğü Aviator Gold",
+    "description": "UV400 koruma, polarize cam, altın çerçeve aviator model.",
+    "price": 329,
+    "category": "accessories",
+    "rarity": "uncommon",
+    "popularity": 77,
+    "stock": 76,
+    "salesCount": 9876,
+    "rating": 4.5,
+    "images": [
+      "https://images.unsplash.com/photo-1572635196233-4f1925f1e2cc?w=600&h=600&fit=crop"
+    ],
+    "tags": ["gözlük", "güneş", "moda"],
+    "reviews": [
+      { "id": "r18", "author": "Pınar E.", "rating": 4, "comment": "Çok şık duruyor, kaliteli.", "date": "2025-09-08", "helpful": 78 }
+    ]
+  },
+  {
+    "id": "p18",
+    "name": "Minimalist Sırt Çantası",
+    "description": "Su geçirmez kumaş, laptop bölmeli, 25L kapasite.",
+    "price": 449,
+    "originalPrice": 749,
+    "category": "accessories",
+    "rarity": "uncommon",
+    "popularity": 83,
+    "stock": 61,
+    "salesCount": 13456,
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop"
+    ],
+    "tags": ["çanta", "sırt", "okul"],
+    "reviews": [
+      { "id": "r19", "author": "Ali R.", "rating": 5, "comment": "Günlük kullanım için ideal.", "date": "2025-11-15", "helpful": 201 }
+    ]
+  },
+  {
+    "id": "p19",
+    "name": "Aromaterapi Difüzör",
+    "description": "Ultrasonik buhar, 7 renk LED, zamanlayıcı özellikli.",
+    "price": 359,
+    "category": "home",
+    "rarity": "common",
+    "popularity": 71,
+    "stock": 82,
+    "salesCount": 4567,
+    "rating": 4.3,
+    "images": [
+      "https://images.unsplash.com/photo-1602928321679-560bb453f190?w=600&h=600&fit=crop"
+    ],
+    "tags": ["difüzör", "aroma", "wellness"],
+    "reviews": [
+      { "id": "r20", "author": "Nazlı G.", "rating": 4, "comment": "Rahatlatıcı, güzel tasarım.", "date": "2025-08-20", "helpful": 43 }
+    ]
+  },
+  {
+    "id": "p20",
+    "name": "Koşu Bandı Katlanabilir",
+    "description": "Ev tipi katlanabilir koşu bandı, hız ve eğim ayarlı.",
+    "price": 4999,
+    "originalPrice": 7999,
+    "category": "sports",
+    "rarity": "legendary",
+    "popularity": 58,
+    "stock": 8,
+    "salesCount": 1234,
+    "rating": 4.4,
+    "images": [
+      "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=600&h=600&fit=crop"
+    ],
+    "tags": ["koşu", "fitness", "ev"],
+    "reviews": [
+      { "id": "r21", "author": "Serkan M.", "rating": 4, "comment": "Evde spor için harika yatırım.", "date": "2025-07-30", "helpful": 89 }
+    ]
+  },
+  {
+    "id": "p21",
+    "name": "Vintage Denim Ceket",
+    "description": "Yıkamalı efektli vintage denim ceket, unisex model.",
+    "price": 599,
+    "originalPrice": 999,
+    "category": "fashion",
+    "rarity": "rare",
+    "popularity": 80,
+    "stock": 44,
+    "salesCount": 7890,
+    "rating": 4.5,
+    "images": [
+      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=600&h=600&fit=crop"
+    ],
+    "tags": ["ceket", "denim", "vintage"],
+    "reviews": [
+      { "id": "r22", "author": "Cem A.", "rating": 5, "comment": "Tam vintage görünüm!", "date": "2025-10-18", "helpful": 167 }
+    ]
+  },
+  {
+    "id": "p22",
+    "name": "Tablet Stand Alüminyum",
+    "description": "Ayarlanabilir açı, tüm tabletlerle uyumlu, katlanabilir.",
+    "price": 149,
+    "category": "accessories",
+    "rarity": "common",
+    "popularity": 55,
+    "stock": 150,
+    "salesCount": 3456,
+    "rating": 4.1,
+    "images": [
+      "https://images.unsplash.com/photo-1585790050230-5dd28404c5a1?w=600&h=600&fit=crop"
+    ],
+    "tags": ["stand", "tablet", "aksesuar"],
+    "reviews": [
+      { "id": "r23", "author": "Hakan U.", "rating": 4, "comment": "Sağlam ve kullanışlı.", "date": "2025-06-12", "helpful": 23 }
+    ]
+  },
+  {
+    "id": "p23",
+    "name": "Koleksiyonluk Figür - Dragon King",
+    "description": "El boyalı 30cm dragon figürü, sınırlı üretim.",
+    "price": 2499,
+    "originalPrice": 3999,
+    "category": "toys",
+    "rarity": "legendary",
+    "popularity": 92,
+    "stock": 5,
+    "salesCount": 890,
+    "rating": 4.9,
+    "images": [
+      "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=600&h=600&fit=crop"
+    ],
+    "tags": ["figür", "koleksiyon", "dragon"],
+    "reviews": [
+      { "id": "r24", "author": "Yiğit N.", "rating": 5, "comment": "Detaylar inanılmaz, koleksiyonuma ekledim!", "date": "2025-12-10", "helpful": 678 }
+    ]
+  },
+  {
+    "id": "p24",
+    "name": "Wireless Şarj Standı 3-in-1",
+    "description": "Telefon, saat ve kulaklık için aynı anda şarj.",
+    "price": 699,
+    "originalPrice": 1199,
+    "category": "electronics",
+    "rarity": "rare",
+    "popularity": 87,
+    "stock": 48,
+    "salesCount": 10234,
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1591290619762-d2b4a0a6329c?w=600&h=600&fit=crop"
+    ],
+    "tags": ["şarj", "wireless", "stand"],
+    "reviews": [
+      { "id": "r25", "author": "Ece W.", "rating": 5, "comment": "Masaüstü düzenim için mükemmel.", "date": "2025-11-25", "helpful": 145 }
+    ]
+  }
+]

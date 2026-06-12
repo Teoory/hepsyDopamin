@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ad1",
+    "title": "MEGA İNDİRİM FESTİVALİ",
+    "subtitle": "Tüm kategorilerde %70'e varan indirimler!",
+    "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1200&h=400&fit=crop",
+    "placement": "hero",
+    "cta": "Hemen Keşfet",
+    "background": "linear-gradient(135deg, #f97316 0%, #ea580c 100%)"
+  },
+  {
+    "id": "ad2",
+    "title": "Yeni Sezon Moda",
+    "subtitle": "2026 koleksiyonu şimdi satışta",
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&h=400&fit=crop",
+    "placement": "hero",
+    "cta": "Modayı Keşfet",
+    "background": "linear-gradient(135deg, #ec4899 0%, #be185d 100%)"
+  },
+  {
+    "id": "ad3",
+    "title": "Tech Week",
+    "subtitle": "En yeni elektronik ürünler burada",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=400&fit=crop",
+    "placement": "hero",
+    "cta": "Teknoloji Fırsatları",
+    "background": "linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)"
+  },
+  {
+    "id": "ad4",
+    "title": "Ücretsiz Kargo",
+    "subtitle": "500₺ üzeri tüm siparişlerde",
+    "image": "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=800&h=200&fit=crop",
+    "placement": "top_banner",
+    "cta": "Detaylar",
+    "background": "#22c55e"
+  },
+  {
+    "id": "ad5",
+    "title": "Flash Sale - 24 Saat",
+    "subtitle": "Sınırlı stok, kaçırma!",
+    "image": "https://images.unsplash.com/photo-1607083206869-4c7d74535f15?w=800&h=200&fit=crop",
+    "placement": "top_banner",
+    "cta": "Flash Sale",
+    "background": "#ef4444"
+  },
+  {
+    "id": "ad6",
+    "title": "Premium Üyelik",
+    "subtitle": "Ekstra %15 indirim kazan",
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=300&h=400&fit=crop",
+    "placement": "sidebar",
+    "cta": "Üye Ol",
+    "background": "#a855f7"
+  },
+  {
+    "id": "ad7",
+    "title": "Koleksiyon Kutusu",
+    "subtitle": "Sürpriz nadir ürünler",
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=300&h=400&fit=crop",
+    "placement": "sidebar",
+    "cta": "Aç",
+    "background": "#f59e0b"
+  },
+  {
+    "id": "ad8",
+    "title": "Günlük Ödüller",
+    "subtitle": "Her gün ücretsiz kredi kazan",
+    "image": "https://images.unsplash.com/photo-1513885535751-8b1f1a0c2f6e?w=300&h=400&fit=crop",
+    "placement": "sidebar",
+    "cta": "Yakında",
+    "background": "#06b6d4"
+  },
+  {
+    "id": "ad9",
+    "title": "Spor Ekipmanları",
+    "subtitle": "Yaza fit gir!",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&h=300&fit=crop",
+    "placement": "in_feed",
+    "cta": "Spor Ürünleri",
+    "background": "#f59e0b"
+  },
+  {
+    "id": "ad10",
+    "title": "Ev Dekorasyonu",
+    "subtitle": "Evinizi yenileyin",
+    "image": "https://images.unsplash.com/photo-1616046229475-3d9d62a9f2c9?w=600&h=300&fit=crop",
+    "placement": "in_feed",
+    "cta": "Dekorasyon",
+    "background": "#22c55e"
+  },
+  {
+    "id": "ad11",
+    "title": "BÜYÜK YAZ KAMPANYASI",
+    "subtitle": "Binlerce üründe süper fiyatlar",
+    "image": "https://images.unsplash.com/photo-1472851294607-062d8245fe9f?w=1200&h=300&fit=crop",
+    "placement": "promo_section",
+    "cta": "Kampanyayı Gör",
+    "background": "linear-gradient(90deg, #f97316, #facc15)"
+  },
+  {
+    "id": "ad12",
+    "title": "Koleksiyoncular İçin",
+    "subtitle": "Nadir ve efsanevi ürünler",
+    "image": "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=1200&h=300&fit=crop",
+    "placement": "promo_section",
+    "cta": "Koleksiyon",
+    "background": "linear-gradient(90deg, #8b5cf6, #ec4899)"
+  }
+]
