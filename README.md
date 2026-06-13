@@ -1,8 +1,8 @@
-># https://hepsydopamin.vercel.app/
+># [https://hepsydopamin.kofu.com.tr/](https://hepsydopamin.kofu.com.tr/)
 
 ---
 
-# [🛍️ HepsyDopamin](https://hepsydopamin.vercel.app/)
+# [🛍️ HepsyDopamin](https://hepsydopamin.kofu.com.tr/)
 
 > **Tamamen frontend tabanlı bir alışveriş simülasyon oyunu.**
 > Gerçek para harcamadan alışveriş deneyimini yaşa — sanal kredi kazan, ürün topla, seviye atla!
